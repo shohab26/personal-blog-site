@@ -1,0 +1,60 @@
+[
+  {
+    "summary": "🔐 সম্প্রতি দুইটা সিস্টেমের মাঝে একটা secure middleware layer design করছিলাম। কিছু শেখা জিনিস শেয়ার করছি।\r\n\r\nমূল নিয়মটা একটাই: App A কখনো App B-এর সাথে সরাসরি কথা বলবে না। প্রতিটা request একটা Gateway দিয়ে যাবে, যেটা",
+    "tags": [],
+    "date": "2026-08-20",
+    "draft": false,
+    "pinned": false,
+    "readingMinutes": 2,
+    "words": 302,
+    "updated": "2026-08-20T09:43:01.380Z",
+    "title": "Secure Middleware",
+    "kind": "markdown",
+    "lang": "en",
+    "slug": "secure-middleware"
+  },
+  {
+    "summary": "App A (external application/DGM) কখনো সরাসরি App B (App B)-এর সাথে কথা বলবে না। কারণ App A যদি সরাসরি App B-এ access পায়, তাহলে App B-এর security, validation, permission check — সব কিছু App B-কে নিজেই করতে হবে, এবং যেকো",
+    "tags": [],
+    "date": "2026-08-20",
+    "draft": false,
+    "pinned": false,
+    "readingMinutes": 3,
+    "words": 567,
+    "updated": "2026-08-20T09:59:32.543Z",
+    "title": "কেন Middleware/Gateway লাগবে",
+    "kind": "markdown",
+    "lang": "en",
+    "slug": "middleware-gateway"
+  },
+  {
+    "title": "App A কখনো App B-এর credential দেখে না — Gateway সবটা মাঝে দাঁড়িয়ে সামলায়",
+    "summary": "১৫ মিনিটের JWT দিয়ে login থেকে শুরু করে, Gateway-এর চার ধাপের checkpoint পেরিয়ে, GMS পর্যন্ত request পৌঁছানোর সম্পূর্ণ flow — এবং response ফিরে আসার পথ।",
+    "tags": [
+      "security",
+      "architecture"
+    ],
+    "date": "2026-08-19",
+    "draft": false,
+    "readingMinutes": 2,
+    "words": 305,
+    "lang": "bn",
+    "updated": "2026-08-20T09:39:29.123Z",
+    "slug": "app-a-gms-credential-gateway",
+    "pinned": false,
+    "kind": "html"
+  },
+  {
+    "title": "Secure Middleware Flow — Detailed Breakdown",
+    "summary": "",
+    "tags": [],
+    "date": "2026-08-19",
+    "draft": false,
+    "readingMinutes": 1,
+    "words": 46,
+    "lang": "en",
+    "updated": "2026-08-19T12:21:15.923Z",
+    "slug": "secure-middleware-flow-detailed-breakdown",
+    "kind": "html"
+  }
+]

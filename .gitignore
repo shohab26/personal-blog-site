@@ -1,0 +1,12 @@
+node_modules/
+.DS_Store
+*.log
+content/posts.json.broken-*
+
+# Next.js
+.next/
+out/
+next-env.d.ts
+*.tsbuildinfo
+
+tsconfig.tsbuildinfo

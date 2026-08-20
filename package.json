@@ -1,0 +1,26 @@
+{
+  "name": "personal-portal",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A personal blog for publishing self-contained HTML posts.",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "tsc --noEmit",
+    "import": "tsx scripts/import.ts"
+  },
+  "dependencies": {
+    "marked": "^18.0.10",
+    "next": "^16.3.1",
+    "react": "^19.2.8",
+    "react-dom": "^19.2.8"
+  },
+  "devDependencies": {
+    "@types/node": "^26.2.0",
+    "@types/react": "^19.2.18",
+    "@types/react-dom": "^19.2.4",
+    "tsx": "^4.23.12",
+    "typescript": "^7.0.2"
+  }
+}
